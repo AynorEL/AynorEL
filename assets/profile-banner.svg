@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" fill="none">
+<title>Aynor Espinoza Leon — Desarrollador web junior</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#152B43"/></linearGradient>
+<linearGradient id="line" x1="60" y1="0" x2="1140" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#38BDF8"/><stop offset="1" stop-color="#2DD4BF"/></linearGradient>
+</defs>
+<rect width="1200" height="280" rx="20" fill="url(#bg)"/>
+<path d="M850 0V280M920 0V280M990 0V280M1060 0V280M1130 0V280M780 70H1200M780 140H1200M780 210H1200" stroke="#334D64" stroke-opacity=".35"/>
+<circle cx="1050" cy="140" r="94" fill="#0F2235" stroke="#38BDF8" stroke-opacity=".25"/>
+<path d="m1020 110-30 30 30 30m60-60 30 30-30 30m-24-68-16 76" stroke="url(#line)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60" y="48" width="34" height="4" rx="2" fill="#2DD4BF"/>
+<text x="108" y="56" fill="#94A3B8" font-family="Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="3">AYNOREL / PORTAFOLIO</text>
+<text x="60" y="124" fill="#F8FAFC" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="49">Aynor Espinoza Leon</text>
+<text x="62" y="170" fill="#7DD3FC" font-family="Segoe UI,Arial,sans-serif" font-size="25">Desarrollador web junior</text>
+<text x="62" y="215" fill="#CBD5E1" font-family="Segoe UI,Arial,sans-serif" font-size="17">Aplicaciones web · Bases de datos · Soporte técnico</text>
+<rect x="60" y="251" width="1080" height="2" rx="1" fill="url(#line)" opacity=".75"/>
+</svg>
