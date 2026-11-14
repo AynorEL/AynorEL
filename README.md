@@ -1,53 +1,84 @@
-# Aynor Espinoza Leon
+<p align="center">
+  <img src="./assets/profile-banner.svg" width="100%" alt="Aynor Espinoza Leon · Desarrollador web junior · Aplicaciones web, bases de datos y soporte técnico" />
+</p>
 
-### Desarrollador web junior · Técnico en Computación e Informática
+<p align="center">
+  Desarrollo aplicaciones web para <strong>gestión, comercio y educación</strong>.<br />
+  Técnico en Computación e Informática · Áncash, Perú
+</p>
 
-Desarrollo aplicaciones web para gestión, comercio y educación con **PHP, React, Next.js y bases de datos relacionales**. Soy egresado del I.E.S.T.P. San Marcos (2022–2024) y cuento con experiencia en soporte técnico y mantenimiento de equipos.
+<p align="center">
+  <a href="mailto:espinozaleonaynor@gmail.com"><img src="https://img.shields.io/badge/Correo-Escr%C3%ADbeme-0284C7?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Escríbeme por correo" /></a>
+  <a href="https://pe.linkedin.com/in/aynor-espinoza"><img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge" alt="Conectemos en LinkedIn" /></a>
+</p>
 
-**Áncash, Perú** · [Correo](mailto:espinozaleonaynor@gmail.com) · [LinkedIn](https://pe.linkedin.com/in/aynor-espinoza)
+<p align="center"><strong>Busco oportunidades en desarrollo web junior y soporte técnico.</strong></p>
+
+## Tecnologías
+
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&amp;logo=php&amp;logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=171717" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-171717?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/MySQL-00758F?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&amp;logo=tailwindcss&amp;logoColor=38BDF8" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&amp;logo=bootstrap&amp;logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" />
+</p>
 
 ## Proyectos destacados
 
-### [Sistema de certificados](https://github.com/AynorEL/Sistema_Certicado)
-Sistema web con gestión de cursos e inscripciones, generación de certificados PDF y herramientas de validación mediante QR.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 · Certificados digitales</h3>
+      <a href="https://github.com/AynorEL/Sistema_Certicado">
+        <img src="https://raw.githubusercontent.com/AynorEL/Sistema_Certicado/main/docs/capturas/pc-1-admin-panel.jpg" width="100%" alt="Captura del panel administrativo del sistema de certificados" />
+      </a>
+      <p>Cursos, inscripciones y emisión de certificados PDF con verificación mediante QR.</p>
+      <p><sub>PHP · MySQL · Bootstrap · JavaScript</sub></p>
+      <p><a href="https://github.com/AynorEL/Sistema_Certicado"><strong>Explorar proyecto ↗</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 · Gestión hotelera</h3>
+      <a href="https://github.com/AynorEL/SistemaWebHotel">
+        <img src="https://raw.githubusercontent.com/AynorEL/SistemaWebHotel/main/docs/capturas/pc-2-panel.jpg" width="100%" alt="Captura del panel del sistema de gestión hotelera" />
+      </a>
+      <p>Habitaciones, clientes y reservas con control de disponibilidad, check-in y check-out.</p>
+      <p><sub>PHP · MySQL · Bootstrap</sub></p>
+      <p><a href="https://github.com/AynorEL/SistemaWebHotel"><strong>Explorar proyecto ↗</strong></a></p>
+    </td>
+  </tr>
+</table>
 
-**Tecnologías:** PHP · MySQL · Bootstrap · JavaScript
+<sub>Proyectos en evolución. Los pagos incluidos en las demostraciones son simulados.</sub>
 
-### [Sistema de gestión hotelera](https://github.com/AynorEL/SistemaWebHotel)
-Proyecto académico con módulos de usuarios, habitaciones y reservas.
+## En qué estoy trabajando
 
-**Tecnologías:** PHP · MySQL · Bootstrap
+Mejoro mis proyectos y refuerzo **APIs REST, autenticación, permisos y pruebas**.
 
+<details>
+<summary><strong>Más sobre mí · formación, experiencia y otros trabajos</strong></summary>
 
-Los proyectos se encuentran en desarrollo; sus módulos y funcionalidades tienen distintos niveles de avance.
+### Formación y experiencia
 
-## Otros trabajos
+- **Computación e Informática · I.E.S.T.P. San Marcos**, egresado (2022–2024).
+- **Soporte técnico · I.E.S.T.P. San Marcos**, julio–diciembre de 2022. Mantenimiento de 30 equipos, actualizaciones de hardware y software, y apoyo en redes.
 
-- **Tienda virtual agropecuaria:** proyecto académico con catálogo, carrito y autenticación, desarrollado con React, Next.js, Tailwind CSS y MySQL. Repositorio privado.
-- **Inventario de equipos:** proyecto académico con Visual Basic y SQL Server para registrar más de 150 equipos y periféricos.
+### Otros trabajos
+
+- **Tienda virtual agropecuaria:** catálogo, carrito y autenticación con React, Next.js, Tailwind CSS y MySQL. Proyecto académico; repositorio privado.
+- **Inventario de equipos:** registro de más de 150 equipos y periféricos con Visual Basic y SQL Server. Proyecto académico.
 - **Conversor de audio:** herramienta de escritorio con Python, interfaz gráfica y FFmpeg. Repositorio privado.
 
-## Habilidades
+**Conocimientos complementarios:** TypeScript, HTML, CSS, SQL Server, Python, Visual Basic, Java, WordPress y XAMPP.
 
-| Área | Tecnologías y experiencia |
-| --- | --- |
-| Desarrollo web | PHP, JavaScript, TypeScript, React, Next.js, HTML y CSS |
-| Bases de datos | MySQL, SQL Server y SQL |
-| Interfaz y herramientas | Tailwind CSS, Bootstrap, Git, GitHub, XAMPP y WordPress |
-| Otros lenguajes | Python, Visual Basic y Java |
-| Soporte técnico | Mantenimiento de equipos, actualización de hardware y software, y redes |
+</details>
 
-## Experiencia
+---
 
-**Soporte técnico · I.E.S.T.P. San Marcos**  
-Julio–diciembre de 2022
-
-Mantenimiento de 30 equipos y apoyo en redes, con actualizaciones de hardware y software.
-
-## Desarrollo profesional
-
-Actualmente refuerzo mis conocimientos de APIs REST, autenticación, permisos y pruebas, y mejoro la documentación de mis proyectos.
-
-**Busco oportunidades como desarrollador web junior o técnico de soporte.**
-
-[Contactar por correo](mailto:espinozaleonaynor@gmail.com)
+<p align="center">
+  <strong>¿Conversamos sobre tu próximo proyecto o una oportunidad laboral?</strong><br /><br />
+  <a href="mailto:espinozaleonaynor@gmail.com">espinozaleonaynor@gmail.com</a>
+</p>
