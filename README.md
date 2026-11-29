@@ -20,15 +20,15 @@
     <td width="50%" valign="top">
       <sub>01 / EDUCACIÓN</sub>
       <h3>Del curso al certificado digital</h3>
-      <a href="https://github.com/AynorEL/Sistema_Certicado">
-        <img src="https://raw.githubusercontent.com/AynorEL/Sistema_Certicado/main/docs/capturas/pc-1-admin-panel.jpg" width="100%" alt="Sistema de certificados: panel administrativo con cursos, alumnos e inscripciones" />
+      <a href="https://github.com/AynorEL/Sistema_Certificado">
+        <img src="https://raw.githubusercontent.com/AynorEL/Sistema_Certificado/main/docs/capturas/pc-1-admin-panel.jpg" width="100%" alt="Sistema de certificados: panel administrativo con cursos, alumnos e inscripciones" />
       </a>
       <p>Inscripción, aprobación y emisión de <strong>certificados PDF con QR verificable</strong> desde una misma plataforma.</p>
       <p><sub>PHP · MySQL · Bootstrap · JavaScript</sub></p>
       <p>
-        <a href="https://github.com/AynorEL/Sistema_Certicado"><strong>Código ↗</strong></a> ·
-        <a href="https://github.com/AynorEL/Sistema_Certicado#readme">Recorrido e instalación</a> ·
-        <a href="https://github.com/AynorEL/Sistema_Certicado/blob/main/pruebas/recorrido.js">Pruebas</a>
+        <a href="https://github.com/AynorEL/Sistema_Certificado"><strong>Código ↗</strong></a> ·
+        <a href="https://github.com/AynorEL/Sistema_Certificado#readme">Recorrido e instalación</a> ·
+        <a href="https://github.com/AynorEL/Sistema_Certificado/blob/main/pruebas/recorrido.js">Pruebas</a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -54,13 +54,13 @@
 <p>Dos pantallas de los proyectos con datos de demostración.</p>
 
 <p align="center">
-  <a href="https://github.com/AynorEL/Sistema_Certicado/tree/main/docs/capturas"><img src="https://raw.githubusercontent.com/AynorEL/Sistema_Certicado/main/docs/capturas/movil-11-verificacion.jpg" width="210" alt="Verificación pública de un certificado desde el celular" /></a>
+  <a href="https://github.com/AynorEL/Sistema_Certificado/tree/main/docs/capturas"><img src="https://raw.githubusercontent.com/AynorEL/Sistema_Certificado/main/docs/capturas/movil-11-verificacion.jpg" width="210" alt="Verificación pública de un certificado desde el celular" /></a>
   &nbsp;&nbsp;
   <a href="https://github.com/AynorEL/SistemaWebHotel/tree/main/docs/capturas"><img src="https://raw.githubusercontent.com/AynorEL/SistemaWebHotel/main/docs/capturas/movil-5-detalle-reserva.jpg" width="210" alt="Detalle de una reserva y registro de pagos desde el celular" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/AynorEL/Sistema_Certicado/tree/main/docs/capturas">Galería de certificados ↗</a> ·
+  <a href="https://github.com/AynorEL/Sistema_Certificado/tree/main/docs/capturas">Galería de certificados ↗</a> ·
   <a href="https://github.com/AynorEL/SistemaWebHotel/tree/main/docs/capturas">Galería del hotel ↗</a>
 </p>
 
